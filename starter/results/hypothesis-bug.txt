@@ -1,0 +1,8 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0
+rootdir: /mnt/c/Users/dell/OneDrive/Documents/VS/chanariin batalgaa ba turshilt/lab13/lab13-autogen/starter
+configfile: pyproject.toml
+plugins: hypothesis-6.170.36, platformdirs-4.14.10, cov-7.1.0
+collected 0 items
+
+============================ no tests ran in 7.45s =============================

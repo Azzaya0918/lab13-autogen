@@ -3,6 +3,37 @@ platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0
 rootdir: /mnt/c/Users/dell/OneDrive/Documents/VS/chanariin batalgaa ba turshilt/lab13/lab13-autogen/starter
 configfile: pyproject.toml
 plugins: hypothesis-6.170.36, platformdirs-4.14.10, cov-7.1.0
-collected 0 items
+collected 10 items
 
-============================ no tests ran in 7.45s =============================
+tests_hypothesis/test_properties.py ........F.                           [100%]
+
+=================================== FAILURES ===================================
+____________________ test_total_score_invalid_field_raises _____________________
+
+    @given(args=one_field_out_of_range())
+>   def test_total_score_invalid_field_raises(args):
+                   ^^^
+
+tests_hypothesis/test_properties.py:113: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = {'att': 0, 'exam': 0, 'lab': 41, 'quiz1': 0, ...}
+
+    @given(args=one_field_out_of_range())
+    def test_total_score_invalid_field_raises(args):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+E       Failing test case: test_total_score_invalid_field_raises(
+E           args={'att': 0, 'lab': 41, 'quiz1': 0, 'quiz2': 0, 'exam': 0},
+E       )
+E       Explanation:
+E           These lines were always and only run by failing test cases:
+E               /mnt/c/Users/dell/OneDrive/Documents/VS/chanariin batalgaa ba turshilt/lab13/lab13-autogen/starter/calc.py:66
+
+tests_hypothesis/test_properties.py:114: Failed
+================================== Hypothesis ==================================
+`git apply .hypothesis/patches/2026-12-10--cfa5db93.patch` to add failing test cases to your code.
+=========================== short test summary info ============================
+FAILED tests_hypothesis/test_properties.py::test_total_score_invalid_field_raises
+========================= 1 failed, 9 passed in 27.53s =========================

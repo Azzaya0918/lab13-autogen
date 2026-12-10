@@ -1,6 +1,6 @@
 """Hypothesis шинж чанарууд — calc.py-гийн спецификацаас (толгойн тайлбар) гаргав."""
 import pytest
-from hypothesis import given, strategies as st
+from hypothesis import example, given, strategies as st
 import calc
 
 GRADES = {"A", "B", "C", "D", "F"}
@@ -109,6 +109,11 @@ def one_field_out_of_range(draw):
     return args
 
 
+@pytest.mark.xfail(
+    strict=True,
+    reason="Нуугдсан алдаа: calc.py лаб-ыг 0..50 хүртэл зөвшөөрдөг (спек 0..40) -> lab=41 ValueError өгөхгүй",
+)
+@example(args={"att": 0, "lab": 41, "quiz1": 0, "quiz2": 0, "exam": 0})
 @given(args=one_field_out_of_range())
 def test_total_score_invalid_field_raises(args):
     with pytest.raises(ValueError):

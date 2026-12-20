@@ -68,7 +68,7 @@ def test_total_score_valid_bounds():
 
 @pytest.mark.xfail(
     strict=True,
-    reason="calc.py line 54 allows lab up to 50 instead of spec limit 0-40",
+    reason="calc.py line 62 allows lab up to 50 instead of spec limit 0-40",
 )
 def test_total_score_lab_over_40_raises():
     with pytest.raises(ValueError):

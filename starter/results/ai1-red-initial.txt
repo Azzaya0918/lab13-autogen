@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0
+rootdir: /tmp/lab13-check/starter
+configfile: pyproject.toml
+plugins: hypothesis-6.170.36, platformdirs-4.14.10, cov-7.1.0
+collected 49 items
+
+tests_ai1/test_calc.py ..........................................F...... [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_total_score_lab_above_40_raises _____________________
+
+    @pytest.mark.xfail(strict=True, reason="КОД спекийг зөрчсөн: lab 0-40 байх ёстой, код 0-50 зөвшөөрдөг (lab=41 ValueError өгөхгүй)")
+    def test_total_score_lab_above_40_raises():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc.py:86: Failed
+=========================== short test summary info ============================
+FAILED tests_ai1/test_calc.py::test_total_score_lab_above_40_raises - Failed:...
+======================== 1 failed, 48 passed in 19.58s =========================

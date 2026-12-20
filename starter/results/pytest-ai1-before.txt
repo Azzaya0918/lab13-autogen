@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0
+rootdir: /mnt/c/Users/dell/OneDrive/Documents/VS/chanariin batalgaa ba turshilt/lab13/lab13-autogen/starter
+configfile: pyproject.toml
+plugins: hypothesis-6.170.36, platformdirs-4.14.10, cov-7.1.0
+collected 49 items
+
+tests_ai1/test_calc.py ..........................................x...... [100%]
+
+======================== 48 passed, 1 xfailed in 17.28s ========================

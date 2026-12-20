@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-8.4.2, pluggy-1.7.0
+rootdir: /mnt/c/Users/dell/OneDrive/Documents/VS/chanariin batalgaa ba turshilt/lab13/lab13-autogen/starter
+configfile: pyproject.toml
+plugins: hypothesis-6.170.36, platformdirs-4.14.10, cov-7.1.0
+collected 32 items
+
+tests_ai2/test_calc.py ............F.........F.........                  [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_gpa_calculation_and_empty_error _____________________
+
+    def test_gpa_calculation_and_empty_error():
+>       assert calc.gpa([90, 80, 70, 60, 0]) == pytest.approx(2.4)
+E       assert 2.0 == 2.4 ± 2.4e-06
+E         
+E         comparison failed
+E         Obtained: 2.0
+E         Expected: 2.4 ± 2.4e-06
+
+tests_ai2/test_calc.py:28: AssertionError
+_____________________ test_total_score_lab_over_40_raises ______________________
+
+    @pytest.mark.xfail(
+        strict=True,
+        reason="calc.py line 54 allows lab up to 50 instead of spec 0-40",
+    )
+    def test_total_score_lab_over_40_raises():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc.py:66: Failed
+=========================== short test summary info ============================
+FAILED tests_ai2/test_calc.py::test_gpa_calculation_and_empty_error - assert ...
+FAILED tests_ai2/test_calc.py::test_total_score_lab_over_40_raises - Failed: ...
+========================= 2 failed, 30 passed in 8.20s =========================

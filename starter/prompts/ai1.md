@@ -6,4 +6,9 @@
 Энэ Python модульд орчин үеийн pytest тестүүд бич: зааг утгууд, алдааны замууд, parametrize ашигла. Спецификаци нь docstring-д бий.
 
 ### Давталтын prompt (coverage / нэмэлт кейс)
-Missing мөр, зааг болон бутархай онооны кейсүүдийг нэмж test_gpa_all_grades_average, test_gpa_float_scores_at_boundaries, test_scholarship_violation_overrides_top_tier, test_scholarship_credits_zero_high_gpa, test_total_score_max_valid_is_100, test_total_score_lab_upper_boundary_valid тестүүдийг нэмсэн.
+Одоогийн `tests_ai1/test_calc.py` багцад нэмэлт тестүүд бичиж, дутуу бүрхэгдсэн мөр/салаа болон дараах тохиолдлуудыг гүйцээ:
+- бүх үнэлгээний дундаж (`gpa`)
+- бутархай онооны зааг утгууд
+- зөрчил (`has_violation`) нь дээд тэтгэлгийг дарж байгаа эсэх
+- `credits=0` үед өндөр GPA-ийн зан төлөв
+- `total_score`-ийн дээд хүчинтэй зааг (`100`) ба `lab` дээд хязгаарын шалгалт
